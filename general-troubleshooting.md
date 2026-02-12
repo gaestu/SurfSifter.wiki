@@ -16,10 +16,6 @@
 - Source install: re-run `poetry install` (libesedb-python is now a standard dependency).
 - Prebuilt release binary: update to the latest release/installer build.
 
-**Symptom:** `No ESE library available. Install libesedb-python or dissect.esedb ...`
-- Source install: run `poetry install --extras ie` (or `pip install -e .[ie]`).
-- Prebuilt release binary: update to the latest release/installer build.
-
 ## External tools not detected
 **Symptom:** Carving or metadata features are disabled.
 - Ensure the tool is installed and available on your system `PATH`.
